@@ -41,7 +41,7 @@ The layer writes the marker and asserts its presence, its version stamp
 
 - `charly.yml` — the `check-structkind-layer:` candy entity: the `write:` marker
   step and its `check:` assertions.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
